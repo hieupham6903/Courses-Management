@@ -1,0 +1,64 @@
+/* Main styles for the Course Management System */
+
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Card styling */
+.card {
+  border: none;
+  border-radius: 8px;
+}
+
+.card-header {
+  border-radius: 8px 8px 0 0 !important;
+}
+
+/* Form styling */
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Button styling */
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Alert styling */
+.alert {
+  border-radius: 6px;
+}
+
+/* Navigation styling */
+.nav-link {
+  color: #495057;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #0d6efd;
+}
+
+.nav-link.active {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* Container spacing */
+.container {
+  max-width: 1200px;
+}
+
+/* Course card in schedule form */
+.border {
+  border-color: #dee2e6 !important;
+}
+
+/* Readonly input styling */
+.bg-light {
+  background-color: #f8f9fa !important;
+}
